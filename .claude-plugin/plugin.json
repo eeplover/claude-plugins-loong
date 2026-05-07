@@ -1,0 +1,8 @@
+{
+    "name": "claude-plugins-loong",
+    "description": "A collection of useful skills and agents for cross-project reuse",
+    "version": "1.0.0",
+    "author": {
+      "name": "loong"
+    }
+  }
